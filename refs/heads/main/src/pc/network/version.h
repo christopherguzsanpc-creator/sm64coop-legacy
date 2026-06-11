@@ -1,0 +1,1 @@
+#define SM64COOPDX_VERSION "v1.0"
